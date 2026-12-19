@@ -1,5 +1,7 @@
 # Évaluation 1 — Déploiement de UniShop sur Apache Tomcat
 
+**Auteur :** Kolsi Mahdi — DS Architecture logicielle, application UniShop
+
 | Élément | Version |
 |---|---|
 | JDK | 17+ (classes compilées en *class file* 61 = Java 17) |
