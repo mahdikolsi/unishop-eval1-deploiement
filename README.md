@@ -18,7 +18,7 @@ eval1-deploiement/
 ├── docker-compose.yml       MySQL 8.4 initialisé automatiquement
 ├── scripts/deploy.sh|.ps1   déploiement automatisé (vérifs, pilote, config, déploiement, smoke tests)
 ├── scripts/test-commande.sh test de bout en bout d'une commande
-└── preuves/                 captures d'écran à ajouter
+└── preuves/                 captures prises sur mon PC + logs
 ```
 
 ## Constats principaux (vérifiés sur Tomcat 11.0.30 / JDK 21 / MySQL 8.0)
@@ -54,10 +54,12 @@ export CATALINA_HOME=/opt/apache-tomcat-11.0.x DB_PASSWORD='UniShop#2026'
 ./scripts/test-commande.sh 2   # commande + contrôle du stock
 ```
 
-## Preuves (`preuves/`, captures réelles + `preuves/logs/`)
-1. `version.sh` (Tomcat + JVM) · 2. pilote dans `lib/` · 3. `catalina.out` « Deployment of web application archive … has finished »
-4. `/produits` · 5. `/recherche?q=Accessoires` · 6. `/produit?id=1` · 7. formulaire de commande
-8. page de confirmation · 9. stock décrémenté (page ou `SELECT` MySQL) · 10. erreur « Stock insuffisant »
-Plus : erreurs sans pilote, mot de passe incorrect et `NoSuchMethodError` du WAR distribué, et vérification en base.
+## Preuves (`preuves/`)
+Captures prises sur mon PC (Windows, machine MAHDI : JDK 25.0.4.1, Tomcat 11.0.29, MySQL 8.4.11) le 19/12/2026 :
+1. terminal : déploiement automatisé et tests (200/404/400, commande #1, stock 40 → 38, « Stock insuffisant »)
+2. catalogue · 3. recherche « Accessoires » · 4. détail produit · 5. formulaire de commande
+6. confirmation (commande #2) · 7. stock mis à jour (25 → 23) · 8. produit introuvable (404)
+
+`preuves/logs/` : traces des erreurs du WAR distribué (sans pilote, mot de passe `CHANGE_ME`, `NoSuchMethodError`).
 
 L'analyse détaillée des challenges est dans le compte rendu de l'évaluation 1.
