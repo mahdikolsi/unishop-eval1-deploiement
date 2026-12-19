@@ -1,0 +1,2 @@
+Server version: Apache Tomcat/11.0.30
+JVM Version:    21.0.13.1+2-1-24.04.1-Ubuntu

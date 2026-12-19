@@ -1,0 +1,2 @@
+Access denied for user &#39;unishop_user&#39;@&#39;localhost&#39; (using password: YES)
+HTTP 500

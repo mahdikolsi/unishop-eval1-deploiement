@@ -1,0 +1,17 @@
+	java.lang.NoSuchMethodError: 'void jakarta.servlet.RequestDispatcher.forward(jakarta.servlet.http.HttpServletRequest, jakarta.servlet.http.HttpServletResponse)'
+		at tn.unishop.web.CatalogueServlet.doGet(CatalogueServlet.java:16)
+		at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:637)
+		at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:725)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:132)
+--
+	java.lang.NoSuchMethodError: 'void jakarta.servlet.RequestDispatcher.forward(jakarta.servlet.http.HttpServletRequest, jakarta.servlet.http.HttpServletResponse)'
+		at tn.unishop.web.CatalogueServlet.doGet(CatalogueServlet.java:16)
+		at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:637)
+		at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:725)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:132)
+--
+	java.lang.NoSuchMethodError: 'void jakarta.servlet.RequestDispatcher.forward(jakarta.servlet.http.HttpServletRequest, jakarta.servlet.http.HttpServletResponse)'
+		at tn.unishop.web.CatalogueServlet.doGet(CatalogueServlet.java:16)
+		at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:637)
+		at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:725)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:132)

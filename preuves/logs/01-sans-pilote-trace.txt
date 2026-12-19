@@ -1,0 +1,4 @@
+	java.lang.ClassNotFoundException: com.mysql.cj.jdbc.Driver
+		at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:86)
+	java.lang.ExceptionInInitializerError: Exception java.lang.ExceptionInInitializerError [in thread "http-nio-8080-exec-1"]
+		at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:86)

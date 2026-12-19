@@ -1,0 +1,31 @@
+
+[1;34m==> 1. Vérification de l'environnement d'exécution[0m
+Java 21 OK
+Server version: Apache Tomcat/11.0.30
+JVM Version:    21.0.13.1+2-1-24.04.1-Ubuntu
+
+[1;34m==> 2. Pilote JDBC MySQL dans $CATALINA_HOME/lib (absent du WAR fourni)[0m
+Pilote copié.
+
+[1;34m==> 3. Test de la connexion MySQL (port 3306)[0m
+produits
+4
+
+[1;34m==> 4. Configuration : injection de db.properties dans une copie du WAR[0m
+WAR configuré : /tmp/tmp.zHJe3ABBzc/UniShop.war
+
+[1;34m==> 5. Arrêt de Tomcat et nettoyage de l'ancien déploiement[0m
+
+[1;34m==> 6. Déploiement et démarrage[0m
+Tomcat started.
+
+[1;34m==> 7. Vérification (smoke tests)[0m
+/produits                    -> HTTP 200
+/recherche?q=Accessoires     -> HTTP 200
+/produit?id=1                -> HTTP 200
+/commande?id=1               -> HTTP 200
+/produit?id=999              -> HTTP 404
+/produit?id=abc              -> HTTP 400
+
+Ouvrir : http://localhost:8080/UniShop/produits
+Logs   : tail -f /opt/apache-tomcat-11.0.30/logs/catalina.out   (et localhost.2026-12-19.log)

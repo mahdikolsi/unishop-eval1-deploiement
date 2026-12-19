@@ -1,0 +1,1 @@
+19-Dec-2026 04:17:35.899 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deployment of web application archive [/opt/apache-tomcat-11.0.30/webapps/UniShop.war] has finished in [942] ms

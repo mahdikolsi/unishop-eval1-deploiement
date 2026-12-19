@@ -1,0 +1,6 @@
+Stock avant : 40
+Numéro de commande : <strong>#1
+Stock après : 39
+OK : stock décrémenté
+Stock insuffisant pour la quantité demandée.
+OK : stock insuffisant géré
