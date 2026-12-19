@@ -1,3 +1,5 @@
+-- Encodage de la session client : sans cette ligne, un client mysql en latin1 double-encode les accents
+SET NAMES utf8mb4;
 CREATE DATABASE IF NOT EXISTS unishop_db CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
 USE unishop_db;
 

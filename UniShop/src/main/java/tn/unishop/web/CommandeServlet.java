@@ -31,7 +31,7 @@ public class CommandeServlet extends HttpServlet {
         try {
             int produitId = Integer.parseInt(request.getParameter("produitId"));
             int quantite = Integer.parseInt(request.getParameter("quantite"));
-            if (nom == null || nom.isBlank() || email == null || !email.matches("^[^\s@]+@[^\s@]+\.[^\s@]+$")) {
+            if (nom == null || nom.isBlank() || email == null || !email.matches("^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$")) {
                 request.setAttribute("erreur", "Veuillez saisir un nom et une adresse e-mail valide.");
                 request.setAttribute("produit", produitDAO.trouverParId(produitId).orElse(null));
                 request.getRequestDispatcher("/WEB-INF/views/commande.jsp").forward(request, response); return;
